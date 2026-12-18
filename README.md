@@ -18,11 +18,10 @@ This project analyzes PhonePe UPI transaction data in a single, filter-driven Ex
 
 ---
 
-## 🖼️ Dashboard Preview
 
-<p align="center">
-  <img src="Phonepe%20Dashboard.jpg" alt="PhonePe UPI Transaction Dashboard" width="100%">
-</p>
+## 📊 Dashboard Preview
+
+![PhonePe UPI Transaction Dashboard](Dashboard.jpg)
 
 ---
 
