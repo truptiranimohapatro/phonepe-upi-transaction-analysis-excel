@@ -100,7 +100,6 @@ This project analyzes PhonePe UPI transaction data in a single, filter-driven Ex
 ## 📂 Dataset
 
 [⬇️ View PhonePe Raw Data](https://drive.google.com/drive/folders/16yPgDPALiVz6S3OuPq4NXRkDRSJT3PPL?usp=sharing)
-[⬇️ View PhonePe Dashboard](https://docs.google.com/spreadsheets/d/1l4b_xRm9wSnCHHjsYzSZVSgtFY59Np0I/edit?usp=sharing&ouid=110234731011492092452&rtpof=true&sd=true)
 
 ---
 
